@@ -65,7 +65,7 @@ All charts are made with Plotly, so you can hover and zoom.
 1. Clone the repo and install the requirements:
    ```bash
    git clone https://github.com/Yash-1912/Academic-Analytics-System-v1.git
-   cd Academic-Analytics-System-v1-v2
+   cd Academic-Analytics-System-v1
    pip install -r requirements.txt
    ```
 
